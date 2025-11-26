@@ -44,7 +44,7 @@ Este proyecto cumple con todos los requerimientos de la evaluación de portafoli
 Sigue estos pasos para ejecutar el laboratorio en tu entorno local.
 
 ### 1. Clonar y Configurar Entorno
-```bash
+
 git clone <URL_DE_TU_REPOSITORIO>
 cd iqs_project
 
@@ -59,7 +59,6 @@ source venv/bin/activate
   
 
 ### 2. Instalar Dependencias
-code Bash
 
     
 pip install -r requirements.txt
@@ -78,7 +77,6 @@ CREATE DATABASE iqs_db;
 
 Nota: Verifica las credenciales en mad_science/settings.py.
 ### 4. Migraciones
-code Bash
 
     
 python manage.py migrate
@@ -99,7 +97,6 @@ python manage.py loaddata iqs_datos.json
 ▶️ Uso del Sistema
 
     Iniciar Servidor:
-    code Bash
 
         
     python manage.py runserver
@@ -113,7 +110,6 @@ python manage.py loaddata iqs_datos.json
         Usuario Admin: (El que viene en el JSON o crea uno nuevo con python manage.py createsuperuser).
 
 📂 Estructura del Proyecto
-code Text
 
     
 iqs_project/
